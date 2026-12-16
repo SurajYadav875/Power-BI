@@ -79,17 +79,17 @@ Rather than jumping directly into dashboard development, this project emphasizes
 - DAX Fundamentals
 
 
-## 📸 Project Screenshots
+##  Project Screenshots
 
 
 ### Data Model
-<!-- Add your Star Schema screenshot here -->
+<img width="3072" height="1340" alt="image" src="https://github.com/user-attachments/assets/4e19a61c-3c88-4518-bf74-98d7d7d90142" />
 
 ### Relationships
-<!-- Add your relationship configuration screenshot here -->
+<img width="1708" height="1410" alt="image" src="https://github.com/user-attachments/assets/79353308-87d1-4db7-9d45-3402668d5399" />
+<img width="1678" height="1334" alt="image" src="https://github.com/user-attachments/assets/1e28b9e0-d193-48b0-bd0f-82700b9a27e9" />
 
 ### Row-Level Security
-<!-- Add your RLS configuration screenshot here -->
 
 ##  Learning Outcome
 
@@ -97,7 +97,7 @@ This project helped me understand that successful Power BI development starts wi
 
 A well-designed data model improves data consistency, simplifies DAX calculations, supports reliable reporting, and makes Power BI solutions easier to maintain.
 
-## 🔗 Reference
+## Reference
 
 **Original Learning Resource:**
 
@@ -105,9 +105,9 @@ A well-designed data model improves data consistency, simplifies DAX calculation
 
 This project is created for educational and portfolio purposes, based on the concepts explored in the reference tutorial.
 
-## 👨‍💻 Author
+##  Author
 
-Suraj
+Suraj Yadav
 
 Data Analyst | Power BI | SQL | Tableau | Python
 
