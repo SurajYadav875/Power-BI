@@ -90,6 +90,9 @@ Rather than jumping directly into dashboard development, this project emphasizes
 <img width="1678" height="1334" alt="image" src="https://github.com/user-attachments/assets/1e28b9e0-d193-48b0-bd0f-82700b9a27e9" />
 
 ### Row-Level Security
+<img width="2204" height="1292" alt="image" src="https://github.com/user-attachments/assets/59a06473-da1a-4283-889a-3898b2b4ceae" />
+<img width="2676" height="1424" alt="image" src="https://github.com/user-attachments/assets/4ba37b5b-4db1-4ff9-bb52-0b9009d22f4f" />
+
 
 ##  Learning Outcome
 
